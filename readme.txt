@@ -14,9 +14,9 @@ HOW TO OPEN AND EDIT
 6. Keep all three files in the same folder.
 
 CONTACT DETAILS INCLUDED
-Founder: Abduseam Tayib Abamecha
+Founder: Abduselam Tayib Abamecha
 Email: abduselamtayib9@gmail.com
-Phone: not provided yet.
+Phone: 0917803974.
 
 CONTACT FORM NOTE
 The form opens the visitor's default email application using a mailto link. It does NOT send messages directly, store enquiries, or provide a server-side form endpoint. For direct online submissions, connect a backend or a form service before publishing.
