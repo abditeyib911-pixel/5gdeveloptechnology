@@ -17,14 +17,16 @@ languageButton.addEventListener('click', () => {
 menuToggle.addEventListener('click', () => {
   const isOpen = navLinks.classList.toggle('open');
   menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.textContent = isOpen ? '×' : '☰';
+  menuToggle.classList.toggle('active', isOpen);
+  document.body.classList.toggle('menu-open', isOpen);
 });
 
 navLinks.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => {
     navLinks.classList.remove('open');
     menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.textContent = '☰';
+    menuToggle.classList.remove('active');
+    document.body.classList.remove('menu-open');
   });
 });
 
